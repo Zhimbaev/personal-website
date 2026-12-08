@@ -541,26 +541,6 @@ a:hover {
     padding: var(--space-2) var(--space-3);
   }
 
-  .js .menu-button {
-    display: none;
-  }
-
-  .site-nav,
-  .js .site-nav {
-    display: block;
-    flex: 0 1 auto;
-  }
-
-  .site-nav__list {
-    flex-direction: row;
-    gap: var(--space-1);
-    padding-top: 0;
-  }
-
-  .site-nav__link {
-    padding: 8px 10px;
-  }
-
   .hero {
     flex-direction: row;
     align-items: center;
@@ -584,7 +564,35 @@ a:hover {
   }
 }
 
+/* Full horizontal menu only where the longest labels (KK / RU) fit on one row.
+   Below 1200px the compact menu button is used in every language (fixes DEF-01). */
 @media (min-width: 1200px) {
+  .site-header__inner {
+    max-width: 1160px;
+    flex-wrap: nowrap;
+  }
+
+  .js .menu-button {
+    display: none;
+  }
+
+  .site-nav,
+  .js .site-nav {
+    display: block;
+    flex: 0 1 auto;
+  }
+
+  .site-nav__list {
+    flex-direction: row;
+    gap: 2px;
+    padding-top: 0;
+  }
+
+  .site-nav__link {
+    padding: 8px 8px;
+    white-space: nowrap;
+  }
+
   .site-main {
     padding-left: 0;
     padding-right: 0;
