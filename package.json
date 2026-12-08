@@ -1,0 +1,7 @@
+{
+  "name": "zamir-zhimbaev-site",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve site"
+  }
+}

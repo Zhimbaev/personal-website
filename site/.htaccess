@@ -1,0 +1,10 @@
+# Force HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# UTF-8 everywhere
+AddDefaultCharset UTF-8
+
+# Custom 404 page
+ErrorDocument 404 /404.html
