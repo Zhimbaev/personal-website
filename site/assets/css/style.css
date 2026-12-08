@@ -584,8 +584,17 @@ a:hover {
 
   .site-nav__list {
     flex-direction: row;
+    flex-wrap: nowrap;
     gap: 2px;
     padding-top: 0;
+  }
+
+  .site-nav {
+    min-width: 0;
+  }
+
+  .lang-switcher {
+    flex-shrink: 0;
   }
 
   .site-nav__link {

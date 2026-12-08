@@ -21,7 +21,7 @@ Do only what the task asks. Do not add new pages, features or dependencies witho
   `index, education, portfolio, projects, activities, plans, contact` (`.html`).
 - Every page: `<meta charset="UTF-8">`, correct `<html lang>`, translated `<title>` and meta description,
   four `hreflang` alternates (kk, ru, en, x-default) with absolute https URLs to the same page, the favicon link,
-  the inline `html.js` script before the stylesheet, and the same header, nav, language switcher and footer.
+  the inline `html.js` script before the stylesheet, `?v=<version>` on CSS/JS links (bump it on every CSS/JS change), and the same header, nav, language switcher and footer.
 - **When the header, nav or footer changes, update all 21 language pages identically.**
 - One `h1` per page; no skipped heading levels; every image has `alt`, `width`, `height`.
 - User-visible JS strings live in `site/assets/js/i18n.js` for all three languages. Never hard-code
