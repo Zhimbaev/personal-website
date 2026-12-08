@@ -4,7 +4,8 @@
 RewriteEngine On
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTPS} off
-RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Canonical host is fixed (CR-01): the redirect never uses the client-supplied Host header.
+RewriteRule (.*) https://zamir-zhimbaev.freedev.app%{REQUEST_URI} [L,R=301]
 
 # UTF-8 everywhere (Kazakh and Cyrillic text)
 AddDefaultCharset UTF-8
@@ -16,6 +17,13 @@ ErrorDocument 404 /404.html
 # an old stylesheet. HTML must always be revalidated; CSS/JS/images are
 # versioned with ?v=, so they may be cached for a long time.
 <IfModule mod_headers.c>
+  # Security headers (CR-02). The only inline script is allowed by its SHA-256 hash.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self'; img-src 'self'; form-action 'self' mailto:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
