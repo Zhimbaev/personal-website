@@ -70,7 +70,8 @@
 
   /* ---------- Contact form ---------- */
   function showError(field, message) {
-    var error = field.closest('.field').querySelector('.error');
+    var wrapper = field.closest('.field');
+    var error = wrapper ? wrapper.querySelector('.error') : null;
     field.setAttribute('aria-invalid', 'true');
     if (error) {
       error.textContent = message;
