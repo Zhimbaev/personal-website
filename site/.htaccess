@@ -11,3 +11,15 @@ AddDefaultCharset UTF-8
 
 # Custom trilingual 404 page
 ErrorDocument 404 /404.html
+
+# Caching (DEF-01 follow-up): browsers kept an old HTML page that pointed to
+# an old stylesheet. HTML must always be revalidated; CSS/JS/images are
+# versioned with ?v=, so they may be cached for a long time.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|svg|jpg|jpeg|png|webp)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
