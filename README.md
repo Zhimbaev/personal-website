@@ -26,8 +26,8 @@ There is no framework, no build step, no npm dependencies, no database and no se
 │   ├── assets/js/gateway.js language redirect for the root page
 │   ├── assets/img/          zamir.jpg (author's own photo)
 │   ├── en/                  7 English pages
-│   ├── ru/                  7 Russian pages (iteration 2)
-│   └── kk/                  7 Kazakh pages (iteration 2)
+│   ├── ru/                  7 Russian pages
+│   └── kk/                  7 Kazakh pages
 ├── docs/                    report sources, Mermaid diagrams, screenshots
 ├── AGENTS.md                instructions for AI coding agents
 ├── package.json             optional local preview script only
