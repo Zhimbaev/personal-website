@@ -1,10 +1,13 @@
-# Force HTTPS
+# Force HTTPS (InfinityFree sits behind a proxy, so check X-Forwarded-Proto
+# as well as %{HTTPS} to avoid a redirect loop). Enable only after the free
+# SSL certificate is active for the subdomain.
 RewriteEngine On
-RewriteCond %{HTTPS} !=on
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTPS} off
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# UTF-8 everywhere
+# UTF-8 everywhere (Kazakh and Cyrillic text)
 AddDefaultCharset UTF-8
 
-# Custom 404 page
+# Custom trilingual 404 page
 ErrorDocument 404 /404.html

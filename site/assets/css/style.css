@@ -120,7 +120,7 @@ a:hover {
 }
 
 .menu-button {
-  display: inline-flex;
+  display: none; /* shown only when JavaScript runs (see .js below) */
   align-items: center;
   justify-content: center;
   width: 44px;
@@ -152,12 +152,21 @@ a:hover {
 }
 
 /* ============ Nav ============ */
+/* Without JavaScript the menu stays visible, so navigation never breaks (NFR-10). */
 .site-nav {
   flex: 1 0 100%;
+  display: block;
+}
+
+.js .menu-button {
+  display: inline-flex;
+}
+
+.js .site-nav {
   display: none;
 }
 
-.site-nav.is-open {
+.js .site-nav.is-open {
   display: block;
 }
 
@@ -310,7 +319,8 @@ a:hover {
   box-shadow: 0 3px 6px rgba(28, 30, 33, 0.08), 0 8px 22px rgba(28, 30, 33, 0.08);
 }
 
-.card h3 {
+.card h2 {
+  font-size: 1.0625rem;
   color: var(--color-accent-strong);
 }
 
@@ -531,11 +541,12 @@ a:hover {
     padding: var(--space-2) var(--space-3);
   }
 
-  .menu-button {
+  .js .menu-button {
     display: none;
   }
 
-  .site-nav {
+  .site-nav,
+  .js .site-nav {
     display: block;
     flex: 0 1 auto;
   }

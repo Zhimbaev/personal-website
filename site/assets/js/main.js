@@ -91,7 +91,7 @@
   }
 
   function buildMailto(data) {
-    var subject = 'Message from ' + data.name;
+    var subject = window.i18n.get('subject') + ' ' + data.name;
     var body = data.message + '\n\n— ' + data.name + ' (' + data.email + ')';
     return 'mailto:z_zhimbaev@kbtu.kz?subject=' +
       encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
@@ -126,9 +126,13 @@
         valid = false;
       }
 
-      if (!valid) return;
+      if (!valid) {
+        var firstInvalid = form.querySelector('[aria-invalid="true"]');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
 
-      if (status) status.textContent = 'Opening your email application…';
+      if (status) status.textContent = window.i18n.get('opening');
       window.location.href = buildMailto({ name: name, email: email, message: message });
     });
   }
