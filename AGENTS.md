@@ -14,6 +14,7 @@ Do only what the task asks. Do not add new pages, features or dependencies witho
 
 ## Commands
 - Preview: `python3 -m http.server 8000 --directory site` (or `npm run dev`)
+- Regression checks (run after every change to shared markup): `python3 tests/auto_tests.py http://localhost:8765`
 - Syntax check JS: `node --check site/assets/js/main.js site/assets/js/i18n.js site/assets/js/gateway.js`
 
 ## Conventions

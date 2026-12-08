@@ -10,3 +10,4 @@ node_modules/
 # Never commit secrets or hosting credentials
 .env
 *.ftpconfig
+auto_results.md

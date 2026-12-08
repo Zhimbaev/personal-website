@@ -28,6 +28,7 @@ There is no framework, no build step, no npm dependencies, no database and no se
 │   ├── en/                  7 English pages
 │   ├── ru/                  7 Russian pages
 │   └── kk/                  7 Kazakh pages
+├── tests/auto_tests.py      automated regression and consistency checks (Playwright)
 ├── docs/                    report sources, Mermaid diagrams, screenshots
 ├── AGENTS.md                instructions for AI coding agents
 ├── package.json             optional local preview script only
@@ -40,6 +41,7 @@ There is no framework, no build step, no npm dependencies, no database and no se
 |---|---|
 | Local preview (Node) | `npm run dev` → runs `npx serve site` |
 | Local preview (Python) | `python3 -m http.server 8000 --directory site` → open http://localhost:8000 |
+| Automated checks | Start a preview on port 8765, then `python3 tests/auto_tests.py http://localhost:8765` (links, switcher, lang/UTF-8, 6 widths, form, menu, no-JS) |
 | Deploy | Upload the **contents** of `site/` (including `.htaccess`) to `htdocs/` with the InfinityFree File Manager or FTP |
 
 ## Pages
