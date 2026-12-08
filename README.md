@@ -3,7 +3,8 @@
 A trilingual (Kazakh / Russian / English) personal website built as **TSIS #01** for the
 *AI-driven Software Engineering* course at KBTU (Fall 2026), using a documented vibe-coding workflow.
 
-- **Live site:** _https://…freedev.app (added after deployment)_
+- **Live site:** https://zamir-zhimbaev.freedev.app (KK `/kk/`, RU `/ru/`, EN `/en/`)
+- **Release:** tag `v1.0.0` · launched 2026-12-08
 - **Vibe-coding platform:** Bolt.new (free tokens) · review and fixes with Claude (Opus 5.5)
 - **Hosting:** InfinityFree free plan, free subdomain, HTTPS
 
