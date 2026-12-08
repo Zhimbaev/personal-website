@@ -1,0 +1,27 @@
+flowchart TD
+  ROOT["/ index.html<br/>Language gateway<br/>(KK / RU / EN)"]
+  ROOT --> KK["/kk/"]
+  ROOT --> RU["/ru/"]
+  ROOT --> EN["/en/"]
+  subgraph LANG["Same 7 pages in each language folder"]
+    H["index.html<br/>Home"]
+    E["education.html<br/>Education"]
+    P["portfolio.html<br/>Learning Portfolio"]
+    PR["projects.html<br/>Projects"]
+    A["activities.html<br/>Activities & Achievements"]
+    PL["plans.html<br/>Future Plans"]
+    C["contact.html<br/>Contact + Privacy"]
+  end
+  KK --> H
+  RU --> H
+  EN --> H
+  H --- E
+  H --- P
+  H --- PR
+  H --- A
+  H --- PL
+  H --- C
+  PR -.external.-> GH["GitHub:<br/>smart-campus-checker"]
+  C -.opens email.-> MAIL["Visitor's email app"]
+  C -.external.-> TG["Telegram @mizariosss"]
+  ERR["404.html<br/>(trilingual)"] -.links.-> ROOT

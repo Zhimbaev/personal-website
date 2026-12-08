@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1500" viewBox="0 0 1800 1500" font-family="Arial, sans-serif">
+<style>
+ .f{fill:#fff;stroke:#333;stroke-width:2}
+ .b{fill:#e6e6e6;stroke:#777;stroke-width:1.5}
+ .d{fill:#cfcfcf;stroke:#666;stroke-width:1.5}
+ .t{font-size:16px;fill:#222}
+ .s{font-size:13px;fill:#444}
+ .h{font-size:22px;font-weight:bold;fill:#111}
+ .x{stroke:#888;stroke-width:1.5}
+ .l{stroke:#999;stroke-width:6;stroke-linecap:round}
+</style>
+<rect width="1800" height="1500" fill="#fafafa"/>
+<text x="40" y="45" class="h">TSIS #01 — Low-fidelity wireframes (Desktop ≥ 1024 px, Mobile 375 px)</text>
+
+<!-- Desktop Home -->
+<text x="40" y="95" class="t" font-weight="bold">W-01 Desktop · Home (/en/index.html)</text>
+<rect x="40" y="110" width="1060" height="620" class="f"/>
+<rect x="40" y="110" width="1060" height="64" class="b"/>
+<text x="64" y="149" class="t" font-weight="bold">Zamir Zhimbaev</text>
+<text x="330" y="149" class="s">Home · Education · Portfolio · Projects · Activities · Plans · Contact</text>
+<rect x="930" y="128" width="150" height="30" class="d"/><text x="946" y="149" class="s">ҚАЗ | РУС | ENG</text>
+<rect x="90" y="220" width="240" height="240" class="d"/><line x1="90" y1="220" x2="330" y2="460" class="x"/><line x1="330" y1="220" x2="90" y2="460" class="x"/>
+<text x="150" y="485" class="s">Profile photo (alt text)</text>
+<text x="380" y="260" class="h">Hi, I'm Zamir</text>
+<line x1="380" y1="295" x2="900" y2="295" class="l"/><line x1="380" y1="320" x2="860" y2="320" class="l"/><line x1="380" y1="345" x2="700" y2="345" class="l"/>
+<text x="380" y="380" class="s">Short intro: 2nd-year SITE student at KBTU, future backend engineer</text>
+<rect x="380" y="410" width="170" height="44" class="d"/><text x="404" y="438" class="s">View projects →</text>
+<rect x="570" y="410" width="150" height="44" class="b"/><text x="600" y="438" class="s">Contact me</text>
+<rect x="90" y="530" width="300" height="130" class="b"/><text x="110" y="560" class="t">Card: Education</text><line x1="110" y1="590" x2="360" y2="590" class="l"/><line x1="110" y1="615" x2="320" y2="615" class="l"/>
+<rect x="420" y="530" width="300" height="130" class="b"/><text x="440" y="560" class="t">Card: Projects</text><line x1="440" y1="590" x2="690" y2="590" class="l"/><line x1="440" y1="615" x2="650" y2="615" class="l"/>
+<rect x="750" y="530" width="300" height="130" class="b"/><text x="770" y="560" class="t">Card: Activities</text><line x1="770" y1="590" x2="1020" y2="590" class="l"/><line x1="770" y1="615" x2="980" y2="615" class="l"/>
+<rect x="40" y="690" width="1060" height="40" class="b"/><text x="64" y="715" class="s">Footer: © 2026 Zamir Zhimbaev · Privacy statement · GitHub · Telegram</text>
+
+<!-- Desktop content page -->
+<text x="40" y="795" class="t" font-weight="bold">W-02 Desktop · Content page template (Education / Portfolio / Projects / Activities / Plans)</text>
+<rect x="40" y="810" width="1060" height="640" class="f"/>
+<rect x="40" y="810" width="1060" height="64" class="b"/>
+<text x="64" y="849" class="t" font-weight="bold">Zamir Zhimbaev</text>
+<text x="330" y="849" class="s">Home · [Education] · Portfolio · Projects · Activities · Plans · Contact</text>
+<rect x="930" y="828" width="150" height="30" class="d"/><text x="946" y="849" class="s">ҚАЗ | РУС | ENG</text>
+<text x="90" y="930" class="h">Page title (h1)</text>
+<line x1="90" y1="960" x2="700" y2="960" class="l"/>
+<rect x="90" y="990" width="960" height="120" class="b"/><text x="110" y="1020" class="t">Section / timeline item 1 (e.g. KBTU · SITE · Computer Systems and Software)</text><line x1="110" y1="1050" x2="900" y2="1050" class="l"/><line x1="110" y1="1075" x2="760" y2="1075" class="l"/>
+<rect x="90" y="1130" width="960" height="120" class="b"/><text x="110" y="1160" class="t">Section / timeline item 2 (e.g. Lyceum No. 60, Astana)</text><line x1="110" y1="1190" x2="900" y2="1190" class="l"/><line x1="110" y1="1215" x2="760" y2="1215" class="l"/>
+<rect x="90" y="1270" width="465" height="120" class="b"/><text x="110" y="1300" class="t">Card (subject / project)</text><line x1="110" y1="1330" x2="520" y2="1330" class="l"/>
+<rect x="585" y="1270" width="465" height="120" class="b"/><text x="605" y="1300" class="t">Card (subject / project)</text><line x1="605" y1="1330" x2="1015" y2="1330" class="l"/>
+<rect x="40" y="1410" width="1060" height="40" class="b"/><text x="64" y="1435" class="s">Footer</text>
+
+<!-- Mobile home -->
+<text x="1160" y="95" class="t" font-weight="bold">W-03 Mobile · Home</text>
+<rect x="1160" y="110" width="290" height="620" rx="18" class="f"/>
+<rect x="1160" y="110" width="290" height="56" rx="18" class="b"/>
+<text x="1176" y="144" class="s" font-weight="bold">Zamir Z.</text>
+<rect x="1290" y="126" width="80" height="26" class="d"/><text x="1296" y="144" class="s">ҚАЗ|РУ|EN</text>
+<rect x="1385" y="124" width="50" height="30" class="d"/><text x="1397" y="144" class="t">☰</text>
+<rect x="1225" y="190" width="160" height="160" class="d"/><line x1="1225" y1="190" x2="1385" y2="350" class="x"/><line x1="1385" y1="190" x2="1225" y2="350" class="x"/>
+<text x="1185" y="390" class="t" font-weight="bold">Hi, I'm Zamir</text>
+<line x1="1185" y1="415" x2="1420" y2="415" class="l"/><line x1="1185" y1="438" x2="1390" y2="438" class="l"/>
+<rect x="1185" y="465" width="240" height="40" class="d"/><text x="1240" y="490" class="s">View projects →</text>
+<rect x="1185" y="520" width="240" height="40" class="b"/><text x="1260" y="545" class="s">Contact me</text>
+<rect x="1185" y="580" width="240" height="60" class="b"/><text x="1200" y="615" class="s">Card: Education (stacked)</text>
+<rect x="1185" y="650" width="240" height="40" class="b"/><text x="1200" y="675" class="s">Card: Projects …</text>
+
+<!-- Mobile menu open -->
+<text x="1490" y="95" class="t" font-weight="bold">W-04 Mobile · Menu open</text>
+<rect x="1490" y="110" width="290" height="620" rx="18" class="f"/>
+<rect x="1490" y="110" width="290" height="56" rx="18" class="b"/>
+<text x="1506" y="144" class="s" font-weight="bold">Zamir Z.</text>
+<rect x="1620" y="126" width="80" height="26" class="d"/><text x="1626" y="144" class="s">ҚАЗ|РУ|EN</text>
+<rect x="1715" y="124" width="50" height="30" class="d"/><text x="1730" y="144" class="t">✕</text>
+<rect x="1490" y="166" width="290" height="340" class="b"/>
+<text x="1515" y="205" class="t">Home</text>
+<rect x="1505" y="222" width="260" height="34" class="d"/><text x="1515" y="245" class="t" font-weight="bold">Education (current)</text>
+<text x="1515" y="285" class="t">Portfolio</text><text x="1515" y="325" class="t">Projects</text><text x="1515" y="365" class="t">Activities</text><text x="1515" y="405" class="t">Plans</text><text x="1515" y="445" class="t">Contact</text>
+<text x="1505" y="485" class="s">Keyboard: Tab / Esc closes menu</text>
+
+<!-- Mobile contact -->
+<text x="1160" y="795" class="t" font-weight="bold">W-05 Mobile · Contact + form validation</text>
+<rect x="1160" y="810" width="620" height="640" rx="18" class="f"/>
+<rect x="1160" y="810" width="620" height="56" rx="18" class="b"/>
+<text x="1176" y="844" class="s" font-weight="bold">Zamir Z.</text><rect x="1620" y="826" width="80" height="26" class="d"/><text x="1626" y="844" class="s">ҚАЗ|РУ|EN</text><rect x="1715" y="824" width="50" height="30" class="d"/><text x="1727" y="844" class="t">☰</text>
+<text x="1190" y="905" class="h">Contact</text>
+<text x="1190" y="940" class="s">✉ z_zhimbaev@kbtu.kz   ·   Telegram @mizariosss   ·   GitHub</text>
+<text x="1190" y="980" class="s">Name *</text><rect x="1190" y="988" width="560" height="38" class="b"/>
+<text x="1190" y="1050" class="s">Email *</text><rect x="1190" y="1058" width="560" height="38" class="b" stroke="#c00" stroke-width="3"/>
+<text x="1190" y="1116" class="s" fill="#c00">⚠ Validation message in page language (aria-live)</text>
+<text x="1190" y="1150" class="s">Message *</text><rect x="1190" y="1158" width="560" height="110" class="b"/>
+<rect x="1190" y="1285" width="160" height="42" class="d"/><text x="1240" y="1312" class="t">Send</text>
+<rect x="1190" y="1345" width="560" height="80" class="b"/><text x="1205" y="1372" class="s">Privacy statement: the form opens your email app;</text><text x="1205" y="1395" class="s">nothing is stored on this website. No tracking cookies.</text>
+</svg>

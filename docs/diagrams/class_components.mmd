@@ -1,0 +1,58 @@
+classDiagram
+  direction LR
+  class Page {
+    +lang : "kk" | "ru" | "en"
+    +title : string
+    +metaDescription : string
+    +header : SiteHeader
+    +main : content sections
+    +footer : SiteFooter
+  }
+  class SiteHeader {
+    +logo link
+    +navigation : Navigation
+    +switcher : LanguageSwitcher
+  }
+  class Navigation {
+    -menuButton : HTMLButtonElement
+    -menu : HTMLUListElement
+    +init()
+    +toggle()
+    +markCurrent()
+  }
+  class LanguageSwitcher {
+    +links : kk / ru / en (same page)
+    +savePreference(lang)
+  }
+  class ContactForm {
+    -form : HTMLFormElement
+    -recipient : string
+    +init()
+    +validate() bool
+    +showError(field, text)
+    +clearErrors()
+    +buildMailto() string
+  }
+  class Messages {
+    <<i18n.js>>
+    +kk : dictionary
+    +ru : dictionary
+    +en : dictionary
+    +get(key) string (lang from html lang)
+  }
+  class Gateway {
+    <<root index.html>>
+    +detectLanguage()
+    +redirect()
+  }
+  class SiteFooter {
+    +privacy link
+    +copyright
+  }
+  Page *-- SiteHeader
+  Page *-- SiteFooter
+  SiteHeader *-- Navigation
+  SiteHeader *-- LanguageSwitcher
+  Page o-- ContactForm : contact.html only
+  ContactForm ..> Messages : uses
+  Gateway ..> LanguageSwitcher : reads saved preference

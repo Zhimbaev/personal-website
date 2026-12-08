@@ -1,0 +1,29 @@
+sequenceDiagram
+  autonumber
+  actor V as Visitor
+  participant B as Browser
+  participant S as InfinityFree server (HTTPS)
+  participant JS as main.js (ContactForm)
+  participant M as i18n.js (Messages)
+  participant MA as Visitor's email app
+
+  V->>B: Opens /ru/contact.html
+  B->>S: GET /ru/contact.html
+  S-->>B: 200 OK (HTML, UTF-8, lang="ru")
+  B->>JS: DOMContentLoaded → ContactForm.init()
+  V->>B: Clicks "ҚАЗ" in language switcher
+  B->>S: GET /kk/contact.html (same page, other language)
+  S-->>B: 200 OK (lang="kk")
+  V->>B: Fills in the form and presses "Жіберу"
+  B->>JS: submit event (default prevented)
+  JS->>M: get(key), lang = "kk" from <html lang>
+  M-->>JS: Kazakh validation messages
+  JS->>JS: validate(name, email, message)
+  alt Invalid input
+    JS-->>B: showError(field, message in Kazakh)
+    B-->>V: Error text next to the field (aria-live)
+  else Valid input
+    JS->>JS: buildMailto() with encodeURIComponent
+    JS->>MA: window.location = mailto:z_zhimbaev@kbtu.kz?...
+    MA-->>V: Pre-filled email (nothing stored on server)
+  end
