@@ -20,7 +20,7 @@ Do only what the task asks. Do not add new pages, features or dependencies witho
 - Each page exists in `site/kk/`, `site/ru/`, `site/en/` with **the same file name**:
   `index, education, portfolio, projects, activities, plans, contact` (`.html`).
 - Every page: `<meta charset="UTF-8">`, correct `<html lang>`, translated `<title>` and meta description,
-  four `hreflang` alternates (kk, ru, en, x-default) pointing to the same page,
+  four `hreflang` alternates (kk, ru, en, x-default) with absolute https URLs to the same page, the favicon link,
   the inline `html.js` script before the stylesheet, and the same header, nav, language switcher and footer.
 - **When the header, nav or footer changes, update all 21 language pages identically.**
 - One `h1` per page; no skipped heading levels; every image has `alt`, `width`, `height`.
